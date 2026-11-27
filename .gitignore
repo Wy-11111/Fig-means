@@ -1,0 +1,14 @@
+# downloaded and prepared datasets (see README.md)
+data/
+
+# written by the experiment and plotting scripts
+results/
+figures/
+logs/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+venv/
+.venv/
